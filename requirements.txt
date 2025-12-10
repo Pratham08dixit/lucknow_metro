@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+streamlit-webrtc
+requests
+pydantic
+python-multipart
+soundfile
+numpy
+torch
+transformers
+scipy
+sentencepiece
+protobuf
+audiorecorder
+google-generativeai
+pydub
